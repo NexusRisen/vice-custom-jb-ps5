@@ -1,84 +1,82 @@
-<div align="center">
-
-<h1>SaveGarage JB-PS5</h1>
-<h3>Edit Jailbroken PS5 GTA VI Story Saves Directly Over Wi-Fi / LAN</h3>
-<p><strong>No PS5 Data Transfer · No Cloud Queues · No Manual FTP · No <code>elfldr</code> Required</strong></p>
-
-<p>
-  <a href="https://github.com/chewlord76/save-garage-jb-ps5/releases/latest"><img alt="Download Latest Release" src="https://img.shields.io/badge/⬇_DOWNLOAD_LATEST_RELEASE-Windows_%2B_Android_%2B_ELF-fa2889?style=for-the-badge&labelColor=302b50"></a>
-  <a href="https://github.com/chewlord76/save-garage-jb-ps5/releases/latest/download/savegarage-jb-ps5.elf"><img alt="Download PS5 ELF" src="https://img.shields.io/badge/⬇_PS5_PAYLOAD-savegarage--jb--ps5.elf-ff943c?style=for-the-badge&labelColor=302b50"></a>
-  <a href="https://github.com/chewlord76/save-garage-jb-ps5/releases/latest/download/SaveGarage-JB-PS5-android-arm64.apk"><img alt="Download Android APK" src="https://img.shields.io/badge/⬇_ANDROID_APK-arm64--v8a-35c26d?style=for-the-badge&labelColor=302b50"></a>
-  <a href="#donations"><img alt="Donate to JB-PS5 Fork" src="https://img.shields.io/badge/♥_DONATE_TO_JB--PS5_FORK-BTC_%2F_SOL-f7931a?style=for-the-badge&labelColor=302b50"></a>
+<p align="center">
+  <img src="assets/vice-screens/banner.png" alt="Vice Custom JB: Direct-LAN GTA VI Story Save Editor for Jailbroken PS5" width="100%">
 </p>
 
-<p>
-  <a href="https://github.com/chewlord76/save-garage-jb-ps5/releases/latest/download/SaveGarage-JB-PS5-windows-x64.zip"><img alt="Windows ZIP" src="https://img.shields.io/badge/Windows_10%2F11-x64_ZIP-35c26d?style=flat-square&labelColor=302b50"></a>
-  <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-7d2569?style=flat-square&labelColor=302b50"></a>
-  <img alt="100% Local LAN" src="https://img.shields.io/badge/Network-100%25_Local_LAN-35c26d?style=flat-square&labelColor=302b50">
-  <img alt="PS5 Firmware" src="https://img.shields.io/badge/PS5_FW-%E2%89%A413.60_%2B_14.00%E2%80%9314.42-ff943c?style=flat-square&labelColor=302b50">
-  <a href="#donations"><img alt="Support chewlord76" src="https://img.shields.io/badge/Support_JB--PS5_Maintainer-Crypto_Donations-f7931a?style=flat-square&labelColor=302b50"></a>
+<h1 align="center">Vice Custom JB</h1>
+<h3 align="center">Edit Jailbroken PS5 GTA VI Story Saves Directly Over Wi-Fi / LAN</h3>
+<p align="center"><strong>No PS5 Data Transfer · No Cloud Queues · No Manual FTP · No <code>elfldr</code> Required</strong></p>
+
+<p align="center">
+  <a href="https://github.com/NexusRisen/vice-custom-jb-ps5/releases/latest"><img alt="Download Latest Release" src="https://img.shields.io/badge/⬇_DOWNLOAD_LATEST_RELEASE-Windows_%2B_Android_%2B_ELF-ff2a85?style=for-the-badge&labelColor=0f1422"></a>
+  <a href="https://vicecustom.net/jb"><img alt="Vice Custom JB Guide" src="https://img.shields.io/badge/🌐_VICE_CUSTOM_JB_GUIDE-vicecustom.net%2Fjb-26e6d8?style=for-the-badge&labelColor=0f1422"></a>
+  <a href="https://discord.gg/vicecustom"><img alt="Discord Support" src="https://img.shields.io/badge/Discord-discord.gg%2Fvicecustom-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0f1422"></a>
 </p>
 
-<p>
+<p align="center">
+  <a href="https://github.com/NexusRisen/Vice-Custom/releases/latest"><img alt="Main Vice Custom App" src="https://img.shields.io/badge/Main_App-Vice_Custom-ff2a85?style=flat-square&labelColor=0f1422"></a>
+  <a href="https://vicecustom.net/host"><img alt="Host a PS5 Worker" src="https://img.shields.io/badge/Host_PS5_Worker-vicecustom.net%2Fhost-26e6d8?style=flat-square&labelColor=0f1422"></a>
+  <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-7d2569?style=flat-square&labelColor=0f1422"></a>
+  <img alt="100% Local LAN" src="https://img.shields.io/badge/Network-100%25_Local_LAN-35c26d?style=flat-square&labelColor=0f1422">
+  <img alt="PS5 Firmware" src="https://img.shields.io/badge/PS5_FW-%E2%89%A413.60_%2B_14.00%E2%80%9314.42-ff943c?style=flat-square&labelColor=0f1422">
+</p>
+
+<p align="center">
   <a href="#3-step-setup"><b>Setup</b></a> &nbsp;·&nbsp;
-  <a href="#what-you-can-edit"><b>Features</b></a> &nbsp;·&nbsp;
+  <a href="#why-vice-custom-jb"><b>Why Vice Custom JB</b></a> &nbsp;·&nbsp;
   <a href="#screenshots"><b>Screenshots</b></a> &nbsp;·&nbsp;
+  <a href="#already-hosting-for-vice-custom"><b>For PS5 Hosts</b></a> &nbsp;·&nbsp;
   <a href="#pc-port-exports"><b>PC Ports</b></a> &nbsp;·&nbsp;
   <a href="#safety"><b>Safety</b></a> &nbsp;·&nbsp;
   <a href="#build-from-source"><b>Build</b></a> &nbsp;·&nbsp;
-  <a href="#donations"><b>Donate</b></a>
+  <a href="#licence--attribution"><b>Credits</b></a>
 </p>
 
-</div>
-
-<p align="center"><img src="assets/screens/editor-overview.png" alt="SaveGarage JB-PS5 editor overview" width="88%"></p>
-
-> **Downloads:** Grab **`SaveGarage-JB-PS5-windows-x64.zip`** and **`savegarage-jb-ps5.elf`** from **[Releases](https://github.com/chewlord76/save-garage-jb-ps5/releases/latest)**. Enjoying the direct-LAN PS5 workflow? Consider leaving a tip in **[#donations](#donations)**.
+> [!IMPORTANT]
+> **Vice Custom JB** is an independent modified version maintained by **NexusRisen** ([vicecustom.net/jb](https://vicecustom.net/jb) · [NexusRisen/Vice-Custom](https://github.com/NexusRisen/Vice-Custom)). It is **not** the official Save Garage release and is not made, checked, or supported by NotHGM.
+>
+> **Full credit to [chewlord76/save-garage-jb-ps5](https://github.com/chewlord76/save-garage-jb-ps5)** for building the direct-LAN jailbroken PS5 bridge and companion payload (`savegarage-jb-ps5.elf`), **earthonion** for the `garlic-savemgr` CMP modules, and **Billyym1** for the Android APK port ([Billyym1/savegarage-apk.](https://github.com/Billyym1/savegarage-apk.)).
+>
+> Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage) · [Support Save Garage](https://savegarage.dev/support)
 
 ---
 
 ## 3-Step Setup
 
 ### 1. Start Payload Manager (or `elfldr`) on Your PS5
-- **Auto-starts the ELF for you:** Just start **Payload Manager** (`:8084`) or **`elfldr`** (`:9021`) on your jailbroken PS5 — when you click **`Connect & Scan Saves`** in **Windows (`SaveGarage.exe`)** or **Android (`SaveGarage-JB-PS5-android-arm64.apk`)**, the app **automatically uploads and starts `savegarage-jb-ps5.elf`** if port `:9024` isn't running yet. *(You can still launch `savegarage-jb-ps5.elf` manually if you prefer.)*
-- **One universal ELF** supports **FW `≤ 13.60` and `14.00–14.42`** *(built with official `ps5-payload-dev/sdk` `dfcd88c5` + `clang-18`; `13.60` & earlier paths unchanged; `14.23–14.42` not yet console-tested by the maintainer — works with [ElNino](https://github.com/BreadJS/elnino) on `14.00–14.42` with no `kstuff` or ShadowMount needed)*.
+- **Auto-starts the ELF for you:** Just start **Payload Manager** (`:8084`) or **`elfldr`** (`:9021`) on your jailbroken PS5 — when you click **`Connect & Scan Saves`**, the app **automatically uploads and starts `savegarage-jb-ps5.elf`** if port `:9024` isn't running yet. *(You can also launch `savegarage-jb-ps5.elf` manually if you prefer.)*
+- **One universal ELF** supports **FW `≤ 13.60` and `14.00–14.42`** *(built with official `ps5-payload-dev/sdk` `dfcd88c5` + `clang-18`; `13.60` & earlier paths unchanged; works with [ElNino](https://github.com/BreadJS/elnino) on `14.00–14.42` with no `kstuff` or ShadowMount needed; `14.23–14.42` is community-tested)*.
 
 ### 2. Connect & Open a Save
-- **Windows:** Unzip **`SaveGarage-JB-PS5-windows-x64.zip`** and open **`SaveGarage.exe`**. **Android:** Install **`SaveGarage-JB-PS5-android-arm64.apk`** *(ported from [Billyym1/savegarage-apk.](https://github.com/Billyym1/savegarage-apk.) — full credit to Billyym1!)*.
+- **Desktop (Windows / macOS / Linux):** Use **Vice Custom** ([vicecustom.net/jb](https://vicecustom.net/jb)) and click **PS5 JB** in the top bar, or run this standalone JB build directly.
+- **Android:** Install the Android APK *(ported from [Billyym1/savegarage-apk.](https://github.com/Billyym1/savegarage-apk.) — full credit to Billyym1!)*.
 - Enter your **PS5 IP** *(PS5 → Settings → Network → Connection Status)* and click **`Connect & Scan Saves`**.
-- Click **`Load mission names`** *(load your GTA VI `keys.json` once if prompted)*, then click any slot. Your original save is **backed up automatically** before opening.
+- Click **`Load mission names`** *(download/load your GTA VI `keys.json` once if prompted)*, then click any slot. Your original save is **backed up automatically** before opening.
 
 ### 3. Edit & Send Back (or Export for PC)
 - Edit money, cars, outfits, weapons, stats, cheats, missions, or teleport location.
 - **Close GTA VI on your PS5** first so the game doesn't overwrite your slot from RAM.
-- Pick your **Target PS5 slot**, tick the confirmation box, and click **`Send Save to PS5`** — or use the **PC Download** card to export for PC ports.
+- Pick your **Target PS5 slot**, tick the confirmation box, and click **`Send Save to PS5`** — or export directly for PC ports.
 
 *Tip: Want a new slot instead of overwriting an existing one? Save into an empty slot in GTA VI, close the game, click **`Refresh slots & mission names`**, and pick the new slot.*
 
 ---
 
-## Why JB-PS5?
+## Why Vice Custom JB?
 
 - **Direct LAN (`:9024`):** Your saves and `keys.json` never leave your home network.
 - **No `elfldr` Required:** Runs straight from **Payload Manager** *(with optional `:9021` LAN deploy)*.
 - **Native On-Console PFS Engine:** Mounts temporary copies only, rebuilds containers cleanly, and verifies by remounting before swapping.
 - **Mission-Labeled Slots:** Shows `Manual save 1 (SARC0000) — Company Cars · <date>` instead of cryptic folder IDs.
 - **Cross-Slot Safe & Retail Ready:** Handles pushing to another slot safely and supports retail `PPSA38500` saves.
-- **Simple 3-Step UI:** `1. Get Save` → `2. Modify Save` → `3. Send Back` — no cluttered cloud steps in your way.
+- **Built Into Vice Custom:** Also available directly inside the main [Vice Custom](https://github.com/NexusRisen/Vice-Custom) desktop app alongside PS5 Data Transfer and Xbox Series Cloud modes.
 
 ---
 
-## Donations
+## Already Hosting for Vice Custom?
 
-If the **JB-PS5 fork** (`chewlord76/save-garage-jb-ps5`) saved you time, tips help keep direct-LAN PS5 builds, testing, and releases going. Donations are optional and unlock nothing — every feature is free. *(These addresses go directly to the independent `chewlord76` JB-PS5 fork maintainer; scannable QR codes are also built into the app's startup modal and **`Donate (Fork)`** button.)*
-
-| Coin / Network | Address |
-|---|---|
-| **Bitcoin (Taproot)** | `bc1pheq3zy87g4lygwwmesyzc7muzk9wtrd3fne6u80sd94g4pr3kfgs9cyeyz` |
-| **Bitcoin (Native SegWit)** | `bc1qfpx0ufs4tkq5nlkcc9map69ytmtzztl96fyz3q` |
-| **Solana (SOL)** | `hR1Et7i2ta7NTZpDMuxKwswFMvK6iqvmdPqNm3VVqk6` |
-
-<p align="center"><a href="#donations"><b>Bookmark this Donations section</b></a> &nbsp;·&nbsp; <a href="https://github.com/chewlord76/save-garage-jb-ps5/releases/latest"><b>Download Latest Release</b></a></p>
+If you have a jailbroken PS5 and are helping host a **ViceSave** worker (`vicesave-ps5.elf`) for retail PS5 players at **[vicecustom.net/host](https://vicecustom.net/host)**:
+- Use **Vice Custom JB** (`:9024`) to edit your own personal GTA VI saves instantly over LAN with zero queues and zero Data Transfer steps.
+- Run **`vicesave-ps5.elf`** in the background whenever you want to help non-jailbroken PS5 players decrypt and re-sign saves faster.
 
 ---
 
@@ -89,29 +87,39 @@ Story mode only. Every edit is clearly labeled **Tested on PS5**, **Experimental
 | Category | Highlights |
 |---|---|
 | **Money** | Bank (up to `$2,000,000` spendable tier), Family Savings, and cash (`$20,000`) for Lucia & Jason, plus optional BuckMe pending deposits & stacks. |
-| **Garage & Car Editor Studio** | Add up to **40 vehicles** (163 cars/bikes, 328 with Experimental), **94 plate designs** (bulk plate editor), trunks & loot bags, tracker removal, paint finishes, and full-screen 3D **Car Editor Studio** with parts merging, presets (`SGP3-`), and Undo/Redo. |
-| **Police, Standout & Special** | **67 police/emergency/slicktop looks**, **55 standout builds**, **3 edition cars**, plus military/service vehicles like the **Rhino Tank**, **Brigade**, **'20 Marshall**, and **'92 Patriot**. |
-| **3D Wardrobe & Outfits** | Full **3D Wardrobe** (up to HD+ textures), **Unlock all clothing for both**, **4,328+ buildable NPC clothes/chains**, hats/neckwear/watches/jewellery, body sliders, eye colours, tattoos, experimental fursuit colours, outfit editor, and `SG2-` share codes. |
-| **Character Looks (Experimental)** | Swap NPC looks onto Lucia or Jason (Mandy, Vicki, Sexyy Red, Valentina & more) with one-click restore to their original look. |
-| **Guns, Ammo & Consumables** | Refill every carried ammo type, add guns & weapon kits, preview **55 guns in 3D** with attachments, unlock finishes, and max consumables (Adrenaline, Zombix, Cigarettes, Cigars, Vapes, Manifesticks). |
+| **3D Garage & Car Studio** | Add up to **40 vehicles** (163 cars/bikes, 328 with Experimental), custom license plates, trunks & loot bags, tracker removal, paint finishes, and full-screen 3D **Car Editor Studio** with parts merging, presets, and Undo/Redo. |
+| **Police, Standout & Special** | **Police/emergency/slicktop looks**, **55 standout builds**, **edition cars**, plus military/service vehicles like the **Rhino Tank**, **Brigade**, **'20 Marshall**, and **'92 Patriot**. |
+| **3D Wardrobe & Outfits** | Full **3D Wardrobe**, **Unlock all clothing for both**, **buildable NPC clothes/chains**, hats/neckwear/watches/jewellery, body sliders, eye colours, tattoos, outfit editor, and share codes. |
+| **Character Looks (Experimental)** | Swap NPC looks onto Lucia or Jason with one-click restore to their original look. |
+| **Guns, Ammo & Consumables** | Refill every carried ammo type, add guns & weapon kits, preview **55 guns in 3D** with attachments, unlock finishes, and edit consumables (Adrenaline, Zombix, Cigarettes, Cigars, Vapes, Manifesticks). |
 | **Completion & Cheats** | Complete the full **100% checklist** (stunts, collectibles, gyms, robberies, hoops, shooting ranges, races, Bret's Target Decks, compendium), unlock all **62 story cheats**, re-offer missed events, and fix softlocks. |
 | **Stats, World & Map** | 90 named stats, trophy counters, health/armour/vest, strength/cardio/focus levels & capacity bars, time of day, relationship, full **889-region map reveal**, and **2D/3D Teleport map** of Leonida. |
-| **Languages & Themes** | **16 languages** (including RTL Arabic), Dark/Light/System themes, colour-vision accessibility modes, and scalable text. |
 
 ---
 
 ## Screenshots
 
+<p align="center">
+  <img src="assets/vice-screens/garage-studio.png" alt="Vice Custom 3D Garage and Car Editor Studio" width="94%">
+  <br><b>3D Garage &amp; Car Editor Studio:</b> Spin your actual garage cars in 3D, edit paint, wheels, stance, body kits, custom Leonida plates, Fuel, Condition, and Radio.
+</p>
+
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="assets/screens/wardrobe-3d-outfit-editor.gif" alt="3D Wardrobe editor" width="100%"><br><b>3D Wardrobe:</b> try clothes on Lucia or Jason in real time.</td>
-    <td width="50%" valign="top"><img src="assets/screens/garage-car-editor-studio.gif" alt="Car Editor Studio" width="100%"><br><b>Car Editor Studio:</b> paint, rims, parts, liveries & plates in 3D.</td>
+    <td width="50%" valign="top"><img src="assets/vice-screens/studio-editor.png" alt="Vice Custom Main Save Studio" width="100%"><br><b>Main Save Studio:</b> Top-bar console switcher, Recent Saves, Streamer Mode, and 1-click Quick Boosts.</td>
+    <td width="50%" valign="top"><img src="assets/vice-screens/garage-fleet.png" alt="Vice Custom Car Quick Actions and Radio Stations" width="100%"><br><b>Car Quick Actions &amp; 25 Radio Stations:</b> One-click Repair, Full fuel, Clean cars, Bigger trunk, and 25 radio stations.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="assets/screens/garage-police-light-bar.gif" alt="Police 19 Buffalo preview" width="100%"><br><b>Police & Emergency:</b> patrol, slicktop & service looks with light bars.</td>
-    <td width="50%" valign="top"><img src="assets/screens/editor-completion.gif" alt="Completion editor" width="100%"><br><b>100% Completion:</b> checklist, stunts, collectibles & cheats.</td>
+    <td width="50%" valign="top"><img src="assets/vice-screens/trunk-editor.png" alt="Vice Custom Car Trunk Editor" width="100%"><br><b>Car Trunk Editor:</b> Resize trunks up to 10 slots and pack Narcotics &amp; Jewelry stash bags.</td>
+    <td width="50%" valign="top"><img src="assets/vice-screens/guns-consumables.png" alt="Vice Custom Pocket Consumables Editor" width="100%"><br><b>Pocket Consumables:</b> Set exact counts or max Zombix, Adrenaline, Cigarettes, Cigars, Vapes, and more.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/vice-screens/editor-money.png" alt="Vice Custom Money and BuckMe Accounts Editor" width="100%"><br><b>Money &amp; BuckMe Accounts:</b> Live Net Worth breakdown, safe bank limits, and pending deposits.</td>
+    <td width="50%" valign="top"><img src="assets/vice-screens/teleport-map.png" alt="Vice Custom Interactive Leonida Teleport Map" width="100%"><br><b>Interactive Leonida Teleport Map:</b> Click any landmark or street-level spot to teleport.</td>
   </tr>
 </table>
+
+### In-Game PS5 Results
 
 <table>
   <tr>
@@ -121,19 +129,11 @@ Story mode only. Every edit is clearly labeled **Tested on PS5**, **Experimental
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td width="33%" valign="top"><img src="assets/screens/teleport-map-2d.png" alt="Teleport Map 2D" width="100%"><br><b>Teleport Map (2D)</b></td>
-    <td width="33%" valign="top"><img src="assets/screens/teleport-satellite-3d.png" alt="Teleport Satellite 3D" width="100%"><br><b>Satellite (3D)</b></td>
-    <td width="33%" valign="top"><img src="assets/screens/teleport-night-3d.png" alt="Teleport Night 3D" width="100%"><br><b>Night (3D)</b></td>
-  </tr>
-</table>
-
 ---
 
 ## PC Port Exports
 
-Step 3 includes **"DO YOU WANT TO DOWNLOAD THIS SAVE ON YOUR PC?"**, letting you export your edited PS5 save straight to PC builds:
+Step 3 lets you export your edited PS5 save straight to PC builds:
 
 | Button | Output | Best For |
 |---|---|---|
@@ -149,15 +149,14 @@ Step 3 includes **"DO YOU WANT TO DOWNLOAD THIS SAVE ON YOUR PC?"**, letting you
 
 - **Read-only scanning & pulling:** Listing slots, peeking mission names, and opening saves **never touch** `/user/home/.../savedata_prospero/`. Mounting uses temporary copies under `/data/savegarage/tmp` only.
 - **Automatic PC backups:** Every opened save writes an immutable timestamped ZIP (raw `sdimg_*` + decrypted bundle + SHA-256) on your PC first.
-- **Guarded writes & PS5 backup:** Pushing requires explicit confirmation (`confirm_overwrite=1`), backs up the target slot to `/data/savegarage/backups/` on the PS5, rebuilds the PFS container, **remount-verifies** it, and swaps atomically via `rename()`.
-- **Offline-safe update prompts:** Auto-download stays **off** by default. On startup the app performs a single read-only release check against `chewlord76/save-garage-jb-ps5` (plain `vX.Y.Z` tags so older EXEs detect updates too), and Step 1 flags outdated `savegarage-jb-ps5.elf` payloads running on the PS5.
+- **Guarded writes & PS5 backup:** Pushing requires explicit confirmation (`confirm_overwrite=1`), backs up the target slot to `/data/savegarage/backups/` on the PS5, rebuilds the PFS container, **remount-verifies** it (including the 96-byte `keystone`), and swaps atomically via `rename()`.
 
 <details>
 <summary><b>Architecture & PS5 Payload HTTP API (port 9024)</b></summary>
 
 ```mermaid
 flowchart LR
-    PC["PC: SaveGarage JB-PS5\n(:7283)"] <-->|"LAN HTTP :9024"| ELF["PS5: savegarage-jb-ps5.elf\n(Payload Manager / opt. elfldr :9021)"]
+    PC["PC: Vice Custom JB\n(:7283)"] <-->|"LAN HTTP :9024"| ELF["PS5: savegarage-jb-ps5.elf\n(Payload Manager / opt. elfldr :9021)"]
     ELF -.->|"Read-only scan/copy"| SAVE["/user/home/<uid>/savedata_prospero/"]
     ELF -->|"Temp mount only"| TMP["/data/savegarage/tmp"]
     PC -->|"Immutable ZIP"| PCBAK["PC Backups"]
@@ -205,14 +204,11 @@ python -m unittest tests.test_jb_ps5 -v
 
 ---
 
-## Support the JB-PS5 Fork
-
-Found this useful? **[Grab the latest release](https://github.com/chewlord76/save-garage-jb-ps5/releases/latest)** or **[donate via BTC / Solana](#donations)** (`bc1pheq3…cyeyz` · `bc1qfpx0…yz3q` · `hR1Et7i2…Vqk6`) to support ongoing JB-PS5 maintenance.
-
----
-
 ## Licence & Attribution
 
 Licensed under **GNU GPL v3.0** — see [LICENSE](LICENSE), [NOTICE](NOTICE), and [CREDITS.md](CREDITS.md). Game artwork and data are `(c) Rockstar Games / Take-Two Interactive` (fan-made tool, not endorsed).
 
-Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage). This is an unofficial modified version built for direct-LAN jailbroken PS5 consoles and is not made, checked, or supported by NotHGM.
+- **Direct-LAN Jailbroken PS5 bridge & companion payload (`savegarage-jb-ps5.elf`):** Built by **[chewlord76](https://github.com/chewlord76/save-garage-jb-ps5)**, using `garlic-savemgr` CMP modules by **earthonion**.
+- **Android APK port:** Built by **[Billyym1](https://github.com/Billyym1/savegarage-apk.)**.
+- **Vice Custom JB integration & website:** Maintained by **[NexusRisen](https://github.com/NexusRisen/Vice-Custom)** ([vicecustom.net/jb](https://vicecustom.net/jb)).
+- Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage). This is an unofficial modified version built for direct-LAN jailbroken PS5 consoles and is not made, checked, or supported by NotHGM.
