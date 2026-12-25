@@ -147,9 +147,9 @@ Step 3 lets you export your edited PS5 save straight to PC builds:
 
 ## Safety
 
-- **Read-only scanning & pulling:** Listing slots, peeking mission names, and opening saves **never touch** `/user/home/.../savedata_prospero/`. Mounting uses temporary copies under `/data/savegarage/tmp` only.
+- **Read-only scanning & pulling:** Listing slots, peeking mission names, and opening saves **never touch** `/user/home/.../savedata_prospero/`. Mounting uses temporary copies under `/data/vicecustom-jb/tmp` only.
 - **Automatic PC backups:** Every opened save writes an immutable timestamped ZIP (raw `sdimg_*` + decrypted bundle + SHA-256) on your PC first.
-- **Guarded writes & PS5 backup:** Pushing requires explicit confirmation (`confirm_overwrite=1`), backs up the target slot to `/data/savegarage/backups/` on the PS5, rebuilds the PFS container, **remount-verifies** it (including the 96-byte `keystone`), and swaps atomically via `rename()`.
+- **Guarded writes & PS5 backup:** Pushing requires explicit confirmation (`confirm_overwrite=1`), backs up the target slot to `/data/vicecustom-jb/backups/` on the PS5, rebuilds the PFS container, **remount-verifies** it (including the 96-byte `keystone`), and swaps atomically via `rename()`.
 
 <details>
 <summary><b>Architecture & PS5 Payload HTTP API (port 9024)</b></summary>
@@ -158,9 +158,9 @@ Step 3 lets you export your edited PS5 save straight to PC builds:
 flowchart LR
     PC["PC: Vice Custom JB\n(:7283)"] <-->|"LAN HTTP :9024"| ELF["PS5: vicecustom-jb-ps5.elf\n(Payload Manager / opt. elfldr :9021)"]
     ELF -.->|"Read-only scan/copy"| SAVE["/user/home/<uid>/savedata_prospero/"]
-    ELF -->|"Temp mount only"| TMP["/data/savegarage/tmp"]
+    ELF -->|"Temp mount only"| TMP["/data/vicecustom-jb/tmp"]
     PC -->|"Immutable ZIP"| PCBAK["PC Backups"]
-    ELF -->|"Pre-overwrite backup"| PS5BAK["/data/savegarage/backups/"]
+    ELF -->|"Pre-overwrite backup"| PS5BAK["/data/vicecustom-jb/backups/"]
     ELF -->|"Rebuild + remount verify + rename()"| SAVE
 ```
 
