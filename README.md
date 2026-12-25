@@ -34,7 +34,7 @@
 > [!IMPORTANT]
 > **Vice Custom JB** is an independent modified version maintained by **NexusRisen** ([vicecustom.net/jb](https://vicecustom.net/jb) · [NexusRisen/Vice-Custom](https://github.com/NexusRisen/Vice-Custom)). It is **not** the official Save Garage release and is not made, checked, or supported by NotHGM.
 >
-> **Full credit to [chewlord76/save-garage-jb-ps5](https://github.com/chewlord76/save-garage-jb-ps5)** for building the direct-LAN jailbroken PS5 bridge and companion payload (`savegarage-jb-ps5.elf`), **earthonion** for the `garlic-savemgr` CMP modules, and **Billyym1** for the Android APK port ([Billyym1/savegarage-apk.](https://github.com/Billyym1/savegarage-apk.)).
+> **Full credit to [chewlord76/save-garage-jb-ps5](https://github.com/chewlord76/save-garage-jb-ps5)** for building the direct-LAN jailbroken PS5 bridge and companion payload (`vicecustom-jb-ps5.elf`), **earthonion** for the `garlic-savemgr` CMP modules, and **Billyym1** for the Android APK port ([Billyym1/savegarage-apk.](https://github.com/Billyym1/savegarage-apk.)).
 >
 > Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage) · [Support Save Garage](https://savegarage.dev/support)
 
@@ -43,7 +43,7 @@
 ## 3-Step Setup
 
 ### 1. Start Payload Manager (or `elfldr`) on Your PS5
-- **Auto-starts the ELF for you:** Just start **Payload Manager** (`:8084`) or **`elfldr`** (`:9021`) on your jailbroken PS5 — when you click **`Connect & Scan Saves`**, the app **automatically uploads and starts `savegarage-jb-ps5.elf`** if port `:9024` isn't running yet. *(You can also launch `savegarage-jb-ps5.elf` manually if you prefer.)*
+- **Auto-starts the ELF for you:** Just start **Payload Manager** (`:8084`) or **`elfldr`** (`:9021`) on your jailbroken PS5 — when you click **`Connect & Scan Saves`**, the app **automatically uploads and starts `vicecustom-jb-ps5.elf`** if port `:9024` isn't running yet. *(You can also launch `vicecustom-jb-ps5.elf` manually if you prefer.)*
 - **One universal ELF** supports **FW `≤ 13.60` and `14.00–14.42`** *(built with official `ps5-payload-dev/sdk` `dfcd88c5` + `clang-18`; `13.60` & earlier paths unchanged; works with [ElNino](https://github.com/BreadJS/elnino) on `14.00–14.42` with no `kstuff` or ShadowMount needed; `14.23–14.42` is community-tested)*.
 
 ### 2. Connect & Open a Save
@@ -156,7 +156,7 @@ Step 3 lets you export your edited PS5 save straight to PC builds:
 
 ```mermaid
 flowchart LR
-    PC["PC: Vice Custom JB\n(:7283)"] <-->|"LAN HTTP :9024"| ELF["PS5: savegarage-jb-ps5.elf\n(Payload Manager / opt. elfldr :9021)"]
+    PC["PC: Vice Custom JB\n(:7283)"] <-->|"LAN HTTP :9024"| ELF["PS5: vicecustom-jb-ps5.elf\n(Payload Manager / opt. elfldr :9021)"]
     ELF -.->|"Read-only scan/copy"| SAVE["/user/home/<uid>/savedata_prospero/"]
     ELF -->|"Temp mount only"| TMP["/data/savegarage/tmp"]
     PC -->|"Immutable ZIP"| PCBAK["PC Backups"]
@@ -193,7 +193,7 @@ scripts\build_windows.bat          # Windows → build_out/dist/SaveGarage/SaveG
 git clone https://github.com/ps5-payload-dev/sdk.git /tmp/ps5-sdk-src
 git -C /tmp/ps5-sdk-src checkout --detach dfcd88c5b30c6afd60a8ee771e46fef23e6a6aa0
 make -C /tmp/ps5-sdk-src LLVM_CONFIG=llvm-config-18 DESTDIR=/tmp/ps5-payload-sdk install
-cd ps5-payload && make PS5_PAYLOAD_SDK=/tmp/ps5-payload-sdk && python3 patch_fw_1423.py savegarage-jb-ps5.elf && cp savegarage-jb-ps5.elf ../assets/ps5/
+cd ps5-payload && make PS5_PAYLOAD_SDK=/tmp/ps5-payload-sdk && python3 patch_fw_1423.py vicecustom-jb-ps5.elf && cp vicecustom-jb-ps5.elf ../assets/ps5/
 
 # Build Android APK (credit: Billyym1/savegarage-apk.; requires JDK 17, Android SDK 34, Gradle 8.7)
 python android/prepare_assets.py && cd android && gradle --no-daemon assembleDebug
@@ -208,7 +208,7 @@ python -m unittest tests.test_jb_ps5 -v
 
 Licensed under **GNU GPL v3.0** — see [LICENSE](LICENSE), [NOTICE](NOTICE), and [CREDITS.md](CREDITS.md). Game artwork and data are `(c) Rockstar Games / Take-Two Interactive` (fan-made tool, not endorsed).
 
-- **Direct-LAN Jailbroken PS5 bridge & companion payload (`savegarage-jb-ps5.elf`):** Built by **[chewlord76](https://github.com/chewlord76/save-garage-jb-ps5)**, using `garlic-savemgr` CMP modules by **earthonion**.
+- **Direct-LAN Jailbroken PS5 bridge & companion payload (`vicecustom-jb-ps5.elf`):** Built by **[chewlord76](https://github.com/chewlord76/save-garage-jb-ps5)**, using `garlic-savemgr` CMP modules by **earthonion**.
 - **Android APK port:** Built by **[Billyym1](https://github.com/Billyym1/savegarage-apk.)**.
 - **Vice Custom JB integration & website:** Maintained by **[NexusRisen](https://github.com/NexusRisen/Vice-Custom)** ([vicecustom.net/jb](https://vicecustom.net/jb)).
 - Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage). This is an unofficial modified version built for direct-LAN jailbroken PS5 consoles and is not made, checked, or supported by NotHGM.
